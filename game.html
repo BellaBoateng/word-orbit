@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Word Orbit - Game</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="device-body">
+    <div class="phone-shell">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+            <main class="app-screen home-screen">
+                <header class="topbar">
+                    <h1>Word Orbit</h1>
+                </header>
+
+                <section class="game-status-row">
+                    <div class="status-pill" id="progress-pill">0/0</div>
+                    <div class="status-pill current-word" id="current-word">_ _ _</div>
+                    <button class="outline-btn" id="clear-btn" type="button">Clear</button>
+                </section>
+
+                <section class="board-section">
+                    <div class="answer-board" id="board"></div>
+                </section>
+
+                <section class="controls-row">
+                    <button class="circle-control" id="shuffle-btn" type="button">Shuffle</button>
+                    <button class="circle-control" id="hint-btn" type="button">Hint</button>
+                </section>
+
+                <section class="wheel-section">
+                    <div class="letter-wheel" id="letter-wheel"></div>
+                    <button class="main-btn primary-btn" id="submit-btn" type="button">Submit Word</button>
+                </section>
+
+                <nav class="bottom-actions game-actions">
+                    <a class="icon-home" href="index.html" aria-label="Go home">⌂</a>
+                </nav>
+            </main>
+
+            <div id="win-overlay" class="overlay hidden">
+                <div class="win-card">
+                    <h2>Level Complete 🎉</h2>
+                    <p>You earned 100 bonus coins!</p>
+                    <div class="win-actions">
+                        <a class="main-btn secondary-btn" href="index.html">Themes</a>
+                        <button class="main-btn primary-btn" id="play-again-btn" type="button">Play Again</button>
+                    </div>
+                </div>
+            </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
